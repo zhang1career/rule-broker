@@ -5919,16 +5919,16 @@
         },
         {
             "name": "zhang1career/paganini",
-            "version": "0.1.0",
+            "version": "v0.1.1.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/zhang1career/paganini.git",
-                "reference": "35e2b135a55a2a22ac99dc3e18f91890997bec8d"
+                "reference": "2396dd1a9bd6df086e368b796a6df20ac77da586"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/zhang1career/paganini/zipball/35e2b135a55a2a22ac99dc3e18f91890997bec8d",
-                "reference": "35e2b135a55a2a22ac99dc3e18f91890997bec8d",
+                "url": "https://api.github.com/repos/zhang1career/paganini/zipball/2396dd1a9bd6df086e368b796a6df20ac77da586",
+                "reference": "2396dd1a9bd6df086e368b796a6df20ac77da586",
                 "shasum": ""
             },
             "require": {
@@ -5964,10 +5964,10 @@
                 "utils"
             ],
             "support": {
-                "source": "https://github.com/zhang1career/paganini/tree/v0.1.0",
+                "source": "https://github.com/zhang1career/paganini/tree/v0.1.1.2",
                 "issues": "https://github.com/zhang1career/paganini/issues"
             },
-            "time": "2026-01-02T10:41:13+00:00"
+            "time": "2026-01-04T10:16:20+00:00"
         }
     ],
     "packages-dev": [

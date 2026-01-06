@@ -6,10 +6,11 @@ class ApiResponse
 {
 
     /**
-     * @param $data
+     * @param null $data
+     * @param string $msg
      * @return array
      */
-    public static function ok($data = null, $msg = '') : array {
+    public static function ok($data = null, string $msg = '') : array {
         return [
             'data' => $data ?? '',
             'code'  => 0,
@@ -18,11 +19,11 @@ class ApiResponse
     }
 
     /**
-     * @param $code
-     * @param $msg
+     * @param int $code
+     * @param string $msg
      * @return array
      */
-    public static function error($code, $msg) : array {
+    public static function error(int $code, string $msg) : array {
         return [
             'data' => '',
             'code'  => $code,
